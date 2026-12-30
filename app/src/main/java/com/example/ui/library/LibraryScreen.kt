@@ -294,19 +294,24 @@ private fun LibraryHeader(
             verticalAlignment = Alignment.CenterVertically,
             modifier = Modifier.weight(1f)
         ) {
+            val logoPreviewPainter = if (LocalInspectionMode.current) {
+                painterResource(R.drawable.ic_pdf_logo_fg_1798661058339)
+            } else {
+                null
+            }
             Surface(
                 shape = RoundedCornerShape(12.dp),
                 color = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(42.dp)
+                modifier = Modifier.size(44.dp)
             ) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(
-                        imageVector = Icons.Outlined.Description,
-                        contentDescription = null,
-                        tint = MaterialTheme.colorScheme.onPrimary,
-                        modifier = Modifier.size(23.dp)
-                    )
-                }
+                AsyncImage(
+                    model = R.drawable.ic_pdf_logo_fg_1798661058339,
+                    contentDescription = stringResource(R.string.app_name),
+                    placeholder = logoPreviewPainter,
+                    error = logoPreviewPainter,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier.fillMaxSize()
+                )
             }
             Spacer(modifier = Modifier.width(12.dp))
             Column {
