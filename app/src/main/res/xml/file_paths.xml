@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="converted_files"
+        path="converted/" />
+    <files-path
+        name="sample_files"
+        path="samples/" />
+</paths>

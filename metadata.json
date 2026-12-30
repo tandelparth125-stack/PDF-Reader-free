@@ -1,0 +1,6 @@
+{
+  "name": "PDF Reader Free",
+  "description": "Lightweight, super-fast PDF reader by PR369 with full-text search and finder, up/down page navigation, zoom controls, and a lifetime free guarantee.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
